@@ -5,6 +5,7 @@ USC closed so we [meet online](https://github.com/orgs/SCCapstone/teams/dbk/disc
 For next meeting:
 - Choose framework, start learning it
 - Work on Milestones, as usual
+- Meet client
 
 # Members
 
