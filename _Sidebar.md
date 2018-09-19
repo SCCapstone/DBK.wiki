@@ -5,7 +5,6 @@ Logs
 * [Sanders](https://github.com/SCCapstone/DBK/wiki/Peter-Sanders-Personal-Log)
 
 Personas
-
 * [Kate](https://github.com/SCCapstone/DBK/wiki/Persona-1:-Kate-(Flood-Victim))
 * [Dave](https://github.com/SCCapstone/DBK/wiki/Persona-2:-Dave-(DBK-Customer))
 * [Rob](https://github.com/SCCapstone/DBK/wiki/Persona-3:-Rob-(DBK-Employee))
