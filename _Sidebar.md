@@ -1,5 +1,4 @@
 Logs
-* [Brown] (https://github.com/SCCapstone/DBK/wiki/George-Holt-Brown-Personal-Log)
 * [Ford](https://github.com/SCCapstone/DBK/wiki/Nicholas-Ford-Personal-Log)
 * [Lokantsov](https://github.com/SCCapstone/DBK/wiki/Lokantsov-Personal-Log)
 * [Rassmussen](https://github.com/SCCapstone/DBK/wiki/Lane-Rassmussen-Personal-Log)
