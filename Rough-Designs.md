@@ -8,6 +8,6 @@ Information Screen: Designed to help answer questions the user may have. Will ha
 --------------------------------------------------------------------------------------------------------------------------
 Andrew Lokantsov
 
-![https://drive.google.com/open?id=0B-6A5XqriR5oSElkSGxCV0lCYkJBQkMtWFVqMWdjQnp3ZUJF](https://drive.google.com/open?id=0B-6A5XqriR5oSElkSGxCV0lCYkJBQkMtWFVqMWdjQnp3ZUJF)
+![](https://drive.google.com/open?id=0B-6A5XqriR5oSElkSGxCV0lCYkJBQkMtWFVqMWdjQnp3ZUJF)
 
 The screen is meant to be compact and limit the amount of scrolling/moving around as much as possible and to group the options together until the customer can find what they are looking for.
