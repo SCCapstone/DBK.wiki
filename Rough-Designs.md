@@ -14,9 +14,6 @@ Menu View Screen: Shows the menu that slides out from the left when the menu ico
 
 Bluetooth Screen: Shows available devices for the app to connect to. When the app is connected to the device data will be displayed below showing information for calculations.
 
---------------------------------------------------------------------------------------------------------------------------
-Andrew Lokantsov
-
 ![](https://i.groupme.com/1688x2250.jpeg.2eafa4b31dcd4090aeeadba435a92bf2.large)
 
 Alternative Home Screen: The screen is meant to be compact and limit the amount of scrolling/moving around as much as possible and to group the options together until the customer can find what they are looking for.
