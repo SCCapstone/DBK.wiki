@@ -6,6 +6,10 @@ Home Screen: will be the first thing the user sees when the app is opened. The m
 
 Information Screen: Designed to help answer questions the user may have. Will have a definitions section to define technical terms used in the app. It will also contain an FAQ section answering any common questions the user may have. If their questions/ concerns are not answered here, a contact will be made available with a phone number/ email that the user can go to.
 
+![](https://i.groupme.com/1040x1386.jpeg.50e6414553ee45ada8abe8596a78f914.large)
+
+Menu View Screen: Shows the menu that slides out from the left when the menu icon is tapped. Allows the user to navigate to whichever section they need to access.
+
 --------------------------------------------------------------------------------------------------------------------------
 Andrew Lokantsov
 
