@@ -10,6 +10,10 @@ Information Screen: Designed to help answer questions the user may have. Will ha
 
 Menu View Screen: Shows the menu that slides out from the left when the menu icon is tapped. Allows the user to navigate to whichever section they need to access.
 
+![](https://i.groupme.com/3024x4032.jpeg.8fef6ab7da1b41d196b0d8ea2550248b.large)
+
+Bluetooth Screen: Shows available devices for the app to connect to. When the app is connected to the device data will be displayed below showing information for calculations.
+
 --------------------------------------------------------------------------------------------------------------------------
 Andrew Lokantsov
 
