@@ -4,5 +4,5 @@ Met with the team. We made contact with our client through email.Talked about so
 # September 15, 2018
 Coordinated with the team through GroupMe during the storm to get milestone #4 done. Also since our meeting was canceled we talked about specific details about designing the app.
 
-#September 23, 2018
+# September 23, 2018
 Met with the team and contacted the client and decided on a meeting time where we will receive the equipment that we will be working with. Made rough designs on how the app will look like on an android device.
