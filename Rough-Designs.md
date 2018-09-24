@@ -10,6 +10,10 @@ Information Screen: Designed to help answer questions the user may have. Will ha
 
 Menu View Screen: Shows the menu that slides out from the left when the menu icon is tapped. Allows the user to navigate to whichever section they need to access.
 
+![](https://i.groupme.com/1125x1500.jpeg.6cc8d38a93ba4b86ab338216217d0bc9.large)
+
+Calculations Screen: Will be where the user makes their calculations. Will be modified for each type of calulation that needs to be made based off the variables.
+
 ![](https://i.groupme.com/3024x4032.jpeg.8fef6ab7da1b41d196b0d8ea2550248b.large)
 
 Bluetooth Screen: Shows available devices for the app to connect to. When the app is connected to the device data will be displayed below showing information for calculations.
