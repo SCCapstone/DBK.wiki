@@ -1,1 +1,0 @@
-![https://drive.google.com/open?id=0B-6A5XqriR5oSElkSGxCV0lCYkJBQkMtWFVqMWdjQnp3ZUJF](https://drive.google.com/open?id=0B-6A5XqriR5oSElkSGxCV0lCYkJBQkMtWFVqMWdjQnp3ZUJF)Rough Design for the interface of the DBK home page and a few of the side tabs
