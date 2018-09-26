@@ -33,7 +33,9 @@ The DBK Drymatic Boost machine has a bluetooth serial interface. It constantly b
 13:35:13.411 
 ```
 
-Note there is a blank line at the end (i.e., broadcast terminates with `\n\n` or possibly `\n\r\n\r`).
+Note there is a blank line at the end (i.e., broadcast terminates with `\n\n` or possibly `\n\r\n\r`). Also, the time stamps are not part of the broadcast data; they are logs provided by the serial interface used to record the data.
+
+
 The time between broadcasts has been measured once at 2.762 seconds. Further data will be collected about the delay.
 
 The total time to send the transmission was measured once at 166ms. Again, more data will be collected.
