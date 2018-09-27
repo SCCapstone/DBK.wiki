@@ -39,9 +39,9 @@ Client is going to send over documentation that better-matches our needs and a l
 
 -------------------
 
-# In-person Meeting
+# In-person meeting with client
 
-Meeting with client today. He has brought a piece of the DBK Drymatic Boost hardware that we will keep during the project for the sake of writing bluetooth integration.
+Meeting with client today. He has brought a piece of the DBK Drymatic Boost hardware.
 
 App targets a professional who would be using this software (contractors, restoration professionals).
 
@@ -71,3 +71,9 @@ Excel sheet is in email.
 - All inputs are manual
 - Expecting update on energy calculator from client with clarification
 - Outputs should be in both US and metric units (possibly configurable in settings)
+
+# Other news
+
+Have attempted to start building application. I can't make it build. Something about Gradle failing to sync.
+
+Github has accepted my application for their student package, so we will be able to have automated unit testing for our code.
