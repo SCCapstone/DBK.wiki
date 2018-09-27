@@ -39,7 +39,9 @@ Client is going to send over documentation that better-matches our needs and a l
 
 -------------------
 
-Meeting with client today. He has brought a piece of the DBK Drymatic Boost hardware.
+# In-person Meeting
+
+Meeting with client today. He has brought a piece of the DBK Drymatic Boost hardware that we will keep during the project for the sake of writing bluetooth integration.
 
 App targets a professional who would be using this software (contractors, restoration professionals).
 
