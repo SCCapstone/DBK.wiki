@@ -36,3 +36,36 @@ Meeting Next Wednesday at 1400 to discuss the bluetooth connectivity, receive
 hardware, and go over detailed UI design (not exhaustive list)
 
 Client is going to send over documentation that better-matches our needs and a list of competitor applications
+
+-------------------
+
+Meeting with client today. He has brought a piece of the DBK Drymatic Boost hardware.
+
+App targets a professional who would be using this software (contractors, restoration professionals).
+
+Excel sheet is in email.
+
+## Features
+
+- Psychrometric Calculator (see reets drying academy)
+- Bluetooth monitors the status of the machine.
+
+## Bluetooth
+
+- Data can be pulled all at once. Machine saves data until reset.
+- Machine will be reset between jobs. No need to filter information.
+
+- Expecting a template from client regarding the format of the excel file that the app should generate.
+- Little to no information available regarding bluetooth operation.
+
+### Questions
+
+- What are the units of the quantities? Sample data available (see Github wiki)
+
+- What are the failure modes of bluetooth? Answer: this is totally undocumented.
+
+## Calculators
+
+- All inputs are manual
+- Expecting update on energy calculator from client with clarification
+- Outputs should be in both US and metric units (possibly configurable in settings)
