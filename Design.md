@@ -1,14 +1,18 @@
 Designed using Figma
 
-Color Scheme: Blue and White
+Color Scheme: Blue(#1C79E5) and White(#FFFFFF)
 
 Calculations Screen
 
 ![](https://i.groupme.com/403x827.png.d4b6a6e4172e4927a4d5c12cb5214399.large)
 
+The calculations screen is the primary function of this app. The user will input the information listed on the screen and the amount of boost boxes and D2's will be displayed. The "class of water loss" section will be a drop down menu instead of an open input value since it can only be set between 1-5. The default unit system will be set to imperial(Fahrenheit) and 110W respectively, but can be changed in the settings. If the user has questions regarding how to use the calculator, they can tap the information icon in the top right corner to look for answers. 
+
 Main menu
 
 ![](https://i.groupme.com/414x810.png.242a50a649ce4472aa757269f46c030e.large)
+
+This will be the main navigation tool for the user to choose different screens in the app. By tapping the menu icon in the top left, a bar will slide out allowing them to choose their screen of choice. If they clicked it on accident or want to go back, they can tap the back arrow to return to the screen they were on. 
 
 Information screen
 
