@@ -2,6 +2,8 @@ Designed using Figma
 
 Color Scheme: Blue(#1C79E5) and White(#FFFFFF)
 
+Dimensions of all screens: 360 x 640
+
 Calculations Screen
 
 ![](https://i.groupme.com/403x827.png.d4b6a6e4172e4927a4d5c12cb5214399.large)
