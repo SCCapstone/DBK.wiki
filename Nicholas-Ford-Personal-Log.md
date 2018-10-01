@@ -6,3 +6,6 @@ Coordinated with the team through GroupMe during the storm to get milestone #4 d
 
 # September 23, 2018
 Met with the team and contacted the client and decided on a meeting time where we will receive the equipment that we will be working with. Made rough designs on how the app will look like on an android device.
+
+# September 30, 2018
+Met out client in person to discuss details on the app. Gave us our own machine for our testing purposes. Also met with the team again to work on the detailed design of the app.
