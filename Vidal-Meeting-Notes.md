@@ -1,3 +1,18 @@
+### Oct 1, 2018
+
+Met client. Got a piece of hardware: heating unit with info. See [Bluetooth · SCCapstone/DBK Wiki](https://github.com/SCCapstone/DBK/wiki/Bluetooth)
+
+Client gave excel spreadsheet with calculations. 
+
+[Android Developers Bluetooh](https://developer.android.com/guide/topics/connectivity/bluetooth)
+
+Add support for multiple houses. Remember data entered. Allow user to edit. 
+
+For next meeting:
+- research milestone
+- requirements milestone
+
+
 ### Sep 15, 2018
 
 USC closed so we [meet online](https://github.com/orgs/SCCapstone/teams/dbk/discussions/3), and in person.
