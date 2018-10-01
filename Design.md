@@ -8,7 +8,7 @@ Calculations Screen
 
 ![](https://i.groupme.com/403x827.png.d4b6a6e4172e4927a4d5c12cb5214399.large)
 
-The calculations screen is the primary function of this app. The user will input the information listed on the screen and the amount of boost boxes and D2's will be displayed. The "class of water loss" section will be a drop down menu instead of an open input value since it can only be set between 1-5. The default unit system will be set to imperial(Fahrenheit) and 110W respectively, but can be changed in the settings. If the user has questions regarding how to use the calculator, they can tap the information icon in the top right corner to look for answers. 
+The calculations screen is the primary function of this app, and will be the first screen the user sees. This a psychometric calculator, which means it is looking at how much moisture is in the air. The user will input the information listed on the screen and the amount of boost boxes and D2's will be displayed to determine how much drymatic equipment is needed to dry the specified area. The "class of water loss" section will be a drop down menu instead of an open input value since it can only be set between 1-5. The default unit system will be set to imperial(Fahrenheit) and 110W respectively, but can be changed in the settings. If the user has questions regarding how to use the calculator, they can tap the information icon in the top right corner to look for answers. 
 
 Main menu
 
@@ -20,17 +20,25 @@ Information screen
 
 ![](https://i.groupme.com/414x801.png.ad86b87dcfa343c0835388c8f2b68817.large)
 
+The main purpose of this page is to answer any general questions the user may have along with define terms the user may not fully understand. This page can be accessed by tapping the info icon in the right left corner. The main reason this is separated from the rest of the main menu is to allow the user to look up their issue without having to leave the screen they are currently on.
+
 Settings Screen
 
 ![](https://i.groupme.com/409x814.png.bf3febc19e90497bbba7c2d498ef35cc.large)
+
+This screen will allow the user to change the unit system and wattage of the calculations. This allows users not located in the United States to change the unit system from Imperial to Metric and Wattage from 110W to 220W.
 
 Links Screen
 
 ![](https://i.groupme.com/409x807.png.868348011a624d7e9da8d3fa0e73c7ab.large)
 
+All links and contact information will be on this page. If the user has any questions or concerns they can call the number listed, and if they are interested in DBK, they can visit their media pages.
+
 Data Screen
 
 ![](https://i.groupme.com/423x810.png.6eb66c03f29349dab0f4a71cff915462.large)
+
+This page will be where the app connects to the device via Bluetooth. It will take all the data the the drymatic machine has been collecting, and out put it on this screen. It will also create a file that can be shared to the user's email.  
 
 
 
