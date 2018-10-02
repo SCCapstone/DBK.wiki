@@ -44,7 +44,7 @@ Data Screen
 
 ![](https://i.groupme.com/423x810.png.6eb66c03f29349dab0f4a71cff915462.large)
 
-This page will be where the app connects to the device via Bluetooth. It will take all the data the drymatic machine has been collecting, and out put it on this screen. It will also create a file that can be shared to the user's email. 
+This page will be where the app outputs the data from to the device via Bluetooth. It will take all the data the drymatic machine has been collecting, and out put it on this screen. It will also create a file that can be shared to the user's email. 
 The data that will be outputted will be similar to the example in the bluetooth wiki page: https://github.com/SCCapstone/DBK/wiki/Bluetooth 
 
 
