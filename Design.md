@@ -8,7 +8,7 @@ Calculations Screen
 
 ![](https://i.groupme.com/403x827.png.d4b6a6e4172e4927a4d5c12cb5214399.large)
 
-The calculations screen is the primary function of this app, and will be the first screen the user sees. We have opted to completely remove the home page as it was just an exta screen that the user does not need. This a psychometric calculator, which means it is looking at how much moisture is in the air. The user will input the information listed on the screen and the amount of boost boxes and D2's will be displayed to determine how much drymatic equipment is needed to dry the specified area. The "class of water loss" section will be a drop down menu instead of an open input value since it can only be set between 1-5. The default unit system will be set to imperial(Fahrenheit) and 110W respectively, but can be changed in the settings. If the user has questions regarding how to use the calculator, they can tap the information icon in the top right corner to look for answers. 
+The calculations screen is the primary function of this app, and will be the first screen the user sees. We have opted to completely remove the home page as it was just an extra screen that the user does not need. This is a psychometric calculator, which means it is looking at how much moisture is in the air. The user will input the information listed on the screen and the amount of boost boxes and D2's will be displayed to determine how much drymatic equipment is needed to dry the specified area. The "class of water loss" section will be a drop down menu instead of an open input value since it can only be set between 1-5. The default unit system will be set to imperial(Fahrenheit) and 110W respectively, but can be changed in the settings. If the user has questions regarding how to use the calculator, they can tap the information icon in the top right corner to look for answers. 
 
 Main menu
 
@@ -36,13 +36,15 @@ All links and contact information will be on this page. If the user has any ques
 
 Connect to Bluetooth Screen
 
+![](https://i.groupme.com/432x834.png.981628c7692b41ab9e012faba8504280.large)
+
 When the user taps on "device history" in the main menu they will be prompted to connect to the drymatic equipment via bluetooth if they havent already. They will click on the correct device and will connect. Then they will have access to the data in the data screen.
 
 Data Screen
 
 ![](https://i.groupme.com/423x810.png.6eb66c03f29349dab0f4a71cff915462.large)
 
-This page will be where the app connects to the device via Bluetooth. It will take all the data the the drymatic machine has been collecting, and out put it on this screen. It will also create a file that can be shared to the user's email. 
+This page will be where the app connects to the device via Bluetooth. It will take all the data the drymatic machine has been collecting, and out put it on this screen. It will also create a file that can be shared to the user's email. 
 The data that will be outputted will be similar to the example in the bluetooth wiki page: https://github.com/SCCapstone/DBK/wiki/Bluetooth 
 
 
