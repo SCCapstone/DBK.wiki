@@ -34,11 +34,16 @@ Links Screen
 
 All links and contact information will be on this page. If the user has any questions or concerns they can call the number listed, and if they are interested in DBK, they can visit their media pages.
 
+Connect to Bluetooth Screen
+
+When the user taps on "device history" in the main menu they will be prompted to connect to the drymatic equipment via bluetooth if they havent already. They will click on the correct device and will connect. Then they will have access to the data in the data screen.
+
 Data Screen
 
 ![](https://i.groupme.com/423x810.png.6eb66c03f29349dab0f4a71cff915462.large)
 
-This page will be where the app connects to the device via Bluetooth. It will take all the data the the drymatic machine has been collecting, and out put it on this screen. It will also create a file that can be shared to the user's email.  
+This page will be where the app connects to the device via Bluetooth. It will take all the data the the drymatic machine has been collecting, and out put it on this screen. It will also create a file that can be shared to the user's email. 
+The data that will be outputted will be similar to the example in the bluetooth wiki page: https://github.com/SCCapstone/DBK/wiki/Bluetooth 
 
 
 
