@@ -6,7 +6,7 @@ Client gave excel spreadsheet with calculations.
 
 [Android Developers Bluetooh](https://developer.android.com/guide/topics/connectivity/bluetooth)
 
-Add support for multiple houses. Remember data entered. Allow user to edit. 
+Add support for multiple houses. Remember data entered. Allow user to edit. Add all these to your Requirements document.
 
 For next meeting:
 - research milestone
