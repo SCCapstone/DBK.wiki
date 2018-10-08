@@ -9,3 +9,6 @@ Met with the team and contacted the client and decided on a meeting time where w
 
 # September 30, 2018
 Met out client in person to discuss details on the app. Gave us our own machine for our testing purposes. Also met with the team again to work on the detailed design of the app.
+
+# October 7, 2018
+Worked on completing milestones. Did research Android studio.
