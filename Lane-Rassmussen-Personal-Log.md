@@ -1,3 +1,5 @@
+# Oct 9 2018
+learning Android Studio for milestone 3
 # Sept 30 2018
 Met with the client and went over how he wanted the app to be designed. Also received one of the drymatic machines to test Bluetooth on it. The Bluetooth part will just be to output of the data into a file.  Worked on Detailed Designs and created all the screens using figma. Decided to move away from a home page and have the calculations as the first page. 
 # Sept 23 2018
