@@ -3,7 +3,7 @@ Worked on the requirements milestone, created the wiki page and inputted the req
 
 Also completed the research milestone. The main functions/widgets I have implemented is input values, buttons, and spinners. The main function of the app is to take in 2 numbers in the input boxes and compute them by pressing one of the buttons, depending on the type of calculation.
 
-Personal Repository: https://github.com/SCCapstone/m3-lanerass
+[Personal Repository](https://github.com/SCCapstone/m3-lanerass)
 # Oct 9 2018
 learning Android Studio for milestone 3
 # Sept 30 2018
