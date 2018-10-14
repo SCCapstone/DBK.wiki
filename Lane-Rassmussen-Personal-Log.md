@@ -1,3 +1,9 @@
+# Oct 14 2018
+Worked on the requirements milestone, created the wiki page and inputted the requirements in order of priority. The top priority will be the Psychrometric calculator and next will be Bluetooth functionality.
+
+Also completed the research milestone. The main functions/widgets I have implemented is input values, buttons, and spinners. The main function of the app is to take in 2 numbers in the input boxes and compute them by pressing one of the buttons, depending on the type of calculation.
+
+Personal Repository: https://github.com/SCCapstone/m3-lanerass
 # Oct 9 2018
 learning Android Studio for milestone 3
 # Sept 30 2018
