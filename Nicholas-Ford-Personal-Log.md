@@ -1,4 +1,4 @@
-[Personal Repo](https://github.com/SCCapstone/m3-ntford)
+[Milestone 3 Repo](https://github.com/ntford/Milestone-3)
 
 # September 10, 2018
 Met with the team. We made contact with our client through email.Talked about some basic ideas about the project. I will be taking the role of Client Representative.
@@ -14,3 +14,6 @@ Met out client in person to discuss details on the app. Gave us our own machine 
 
 # October 7, 2018
 Worked on completing milestones. Did research Android studio.
+
+# October 14, 2018
+Worked on a demo for milestone 3 using Android Studio. Did basic testing for ideas to implement on project.
