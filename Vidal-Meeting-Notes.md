@@ -1,3 +1,12 @@
+### Oct 15, 2018
+
+Everyone has built M3 app.
+
+Team seems to be making OK progress. Keep learning Android.
+
+For next meeting:
+- start coding
+
 ### Oct 1, 2018
 
 Met client. Got a piece of hardware: heating unit with info. See [Bluetooth · SCCapstone/DBK Wiki](https://github.com/SCCapstone/DBK/wiki/Bluetooth)
