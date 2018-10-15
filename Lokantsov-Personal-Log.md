@@ -5,6 +5,8 @@
 # September 27, 2018
      Rough design created and work started on a detailed design
 # October 4, 2018
-     Working on the research milestone, looking into the design and implementation of Android apps.
+     Working on the research milestone, looking into the design and 
+     implementation of Android apps.
 # October 14, 2018
-     Worked on research milestone finalizations and "dummy project" to get a sense of Android Stuiod and app development
+     Worked on research milestone finalizations and "dummy project" to
+     get a sense of Android Stuiod and app development.
