@@ -1,6 +1,6 @@
 1. Psychometric calculator [Design Image](https://camo.githubusercontent.com/2178490d8b4601091d7f5b44e5b505313bcb18bf/68747470733a2f2f692e67726f75706d652e636f6d2f343033783832372e706e672e64346236613665343137326534393237613464356331326362353231343339392e6c61726765), 
      
-     1.1. Main calculations page needs to output correct values.
+     1.1. Main calculations page needs to output correct values using the [formula](https://github.com/SCCapstone/DBK/wiki/Psychrometric-Calculator-Formula) given.
     
      1.2. Be able to change between imperial and metric, along with kilowatt ratings (done in settings page). [Design Image](https://camo.githubusercontent.com/aa9f0a05e276a3be67594c058403e5ac93fcb32d/68747470733a2f2f692e67726f75706d652e636f6d2f343039783831342e706e672e62663366656263313965393034393762626261376332643439386566333563632e6c61726765)
 
