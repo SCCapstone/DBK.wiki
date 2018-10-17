@@ -8,5 +8,7 @@
      Working on the research milestone, looking into the design and 
      implementation of Android apps.
 # October 14, 2018
-     Worked on research milestone finalizations and "dummy project" to
-     get a sense of Android Stuiod and app development.
+     Worked on research milestone finalization and "dummy project" to
+     get a sense of Android Studio and app development.
+# October 17, 2018
+     Started working on the project in the lab. Initial coding begun.
