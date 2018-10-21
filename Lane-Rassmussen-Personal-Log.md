@@ -1,3 +1,5 @@
+# Oct 21 2018
+Revised the requirements  milestone by adding features such as page saves. Worked on the Architecture milestone as well.
 # Oct 14 2018
 Worked on the requirements milestone, created the wiki page and inputted the requirements in order of priority. The top priority will be the Psychrometric calculator and next will be Bluetooth functionality.
 
