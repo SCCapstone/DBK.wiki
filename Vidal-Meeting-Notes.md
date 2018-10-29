@@ -1,3 +1,19 @@
+### Oct 29, 2018
+- Andrew Lokantsov [@Lokantsov](https://github.com/Lokantsov)
+
+POC Issues are approved:
+
+[#14 save feature for calculations](../issues/14)  
+[#13 navigation drawer for user to switch between screen](../issues/13)  
+[#12 Settings page for the user to switch between units and wattage](../issues/12)  
+[#11 Bluetooth Connects to a device and shows data ](../issues/11)  
+[#10 Psychrometric Calculator takes in user inputted values and outputs correct results](../issues/10)  
+
+Maybe for next semester: share jobs with other co-workers, using firebase.
+
+For next meeting:
+- demo
+
 ### Oct 15, 2018
 
 Everyone has built M3 app.
