@@ -1,3 +1,5 @@
+# Oct 28 2018
+Pushed an empty android activity to the java to test Source Control. Both pushes and pulled the project, along with merging it with the readme in the repo. Also created my own branch to upload changes to without committing to the master.
 # Oct 21 2018
 Revised the requirements  milestone by adding features such as page saves. Worked on the Architecture milestone as well.
 # Oct 14 2018
