@@ -1,3 +1,5 @@
+# Nov 5 2018
+Worked on setting up the git hub for group use. Have the android studio app up on git hub for everyone to push, pull, edit, etc.
 # Oct 28 2018
 Pushed an empty android activity to the repo to test Source Control. Both pushes and pulled the project, along with merging it with the readme in the repo. Also created my own branch to upload changes to without committing to the master.
 # Oct 21 2018
