@@ -17,3 +17,12 @@ Worked on completing milestones. Did research Android studio.
 
 # October 14, 2018
 Worked on a demo for milestone 3 using Android Studio. Did basic testing for ideas to implement on project.
+
+# October 21, 2018
+Met with the team to work on Architecture and Design.
+
+# October 28, 2018
+Finished Architecture with team.
+
+# November 4, 2018
+Met with the team to plan how to go about working on the app to demo in December.
