@@ -1,3 +1,5 @@
+# Nov 11 2018
+Worked on the calculator screen of the app, Have implemented a rough design along with initializing all input and result values. Need to work on getting the inputs to calculate next.
 # Nov 5 2018
 Worked on setting up the git hub for group use. Have the android studio app up on git hub for everyone to push, pull, edit, etc.
 # Oct 28 2018
