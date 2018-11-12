@@ -1,3 +1,13 @@
+### Nov 12, 2018
+- George Brown [@Holtb4000](https://github.com/Holtb4000)
+- Nicholas Ford [@ntford](https://github.com/ntford)
+
+No demo. 
+
+Work on calculations. Work on bluetooth, cannot connect yet.
+
+I think team is running behind. Prioritize integration, and work together in one codebase. 👎 
+
 ### Oct 29, 2018
 - Andrew Lokantsov [@Lokantsov](https://github.com/Lokantsov)
 
