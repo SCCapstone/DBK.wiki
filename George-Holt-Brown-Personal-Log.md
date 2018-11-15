@@ -1,2 +1,17 @@
-# log 1 Sunday sept 23:
+## Nov 11 2018:
+have ironed out screen fragmentation, and have now 2 navigatable screens, working for fluid movement between both and soon to add a 3rd screen that will hold the Bluetooth page. 
+## Nov 5th 2018:
+conversed with group, and are figuring the best way to meet remotely, so to resolve the distance issue challenging our teammates that do not live close to campus. 
+## Oct 28 2018:
+have finished first working screen fragmentation, and have tried to commit to repo, exploring merge errors. 
+## Oct 21 2018: 
+Finished Archetecture milestone with help from the group. have started to think about who will take what role in the design of the application. due to my practice with screen fragmentation, I will continue looking into figuring out my flaws.
+## Oct 14 2018:
+Began to try to make a functional app with the android studio, but have encounteereed a few problems with making my emulator run. I worked to make two fragmented screens, but unfortunately my emulator crashed multiple times. still was able to make it open, fortunately. 
+## Oct 9 2018:
+downloaded android studio and began playing with design ideas in the actual app. will look to further study the information available online for android studio.
+## Sept 30 2018:
+ the client met with the group and went over the design he saw fit for the application. Bluetooth has been built into the actual machine that DBK produces, and we don't have to do any modifications to the away the product works, which is relieving. soon deciding on what platform to use for the app. 
+
+# Sunday sept 23:
  the first log of many, as getting everything together and getting adjusted to github has taken a little time, but i now have the swing. that aside, the project is coming along as good as it can, the client has agreed to give us a device to help develop our application, and will give it to us in meeting, this coming Wednesday. as for the milestone of the project designs, the designs our group has made all look relatively similar, which is good since we all made our concepts from remote locations and collaborated the ideas together. the general framework for the application is not too wild, and again the like-minded approach gives me good hope for the coming week, as we meet face to face with our client for the first time, as he is located in Spartanburg. looking forward to moving into the next week and next milestone.
