@@ -1,3 +1,5 @@
+## Nov 18 2018: 
+heading into the thanksgiving break, I have begun to look at one of the issues Vidal has pojnted out, the readme, and how it needs step by step instruction to install and run our app. the Bluetooth component of this will very important to the use of the app, so I need to check with my group and see the progress on our Bluetooth connectivity. 
 ## Nov 11 2018:
 have ironed out screen fragmentation, and have now 2 navigatable screens, working for fluid movement between both and soon to add a 3rd screen that will hold the Bluetooth page. 
 ## Nov 5th 2018:
