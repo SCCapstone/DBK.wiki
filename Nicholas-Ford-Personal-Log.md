@@ -26,3 +26,9 @@ Finished Architecture with team.
 
 # November 4, 2018
 Met with the team to plan how to go about working on the app to demo in December.
+
+# November 11, 2018
+Contacted the client to ask specific questions that have popped up recently on functionality. Asked for documentation about Bluetooth and the specific data it gives.
+
+# November 18, 2018
+Worked on functionality of the app.
