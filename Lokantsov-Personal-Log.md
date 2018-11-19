@@ -15,3 +15,6 @@
 # November 3, 2018
      Talked to the group about project. Missed last weeks meeting due to emergency so this
      week will cover that time up.
+# November 19, 2018
+     Met with team in Capstone Lab to discuss progress on project and appoint certain problems 
+     to certain people. 
