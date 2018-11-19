@@ -1,3 +1,5 @@
+# Nov 19 2018
+Have completed the calculations screen part of the app. Working on getting everything together for the demo.
 # Nov 11 2018
 Worked on the calculator screen of the app, Have implemented a rough design along with initializing all input and result values. Need to work on getting the inputs to calculate next.
 # Nov 5 2018
