@@ -1,3 +1,5 @@
+# Nov 26 2018
+Continued to work on the demo app. 
 # Nov 19 2018
 Have completed the calculations screen part of the app. Working on getting everything together for the demo.
 # Nov 11 2018
