@@ -18,3 +18,5 @@
 # November 19, 2018
      Met with team in Capstone Lab to discuss progress on project and appoint certain problems 
      to certain people. 
+# November 30
+     Went over issues and starting to fix any that were applied to me.
