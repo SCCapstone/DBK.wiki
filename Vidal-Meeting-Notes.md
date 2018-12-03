@@ -1,3 +1,13 @@
+### Dec 3, 2018
+
+Demo:
+- Calculator page works
+- bluetooth works
+
+Ask Ryan Austin rmaustin@cse.sc.edu.
+
+Missing [#14](../issues/14) [#12](../issues/12) 
+
 ### Nov 12, 2018
 - George Brown [@Holtb4000](https://github.com/Holtb4000)
 - Nicholas Ford [@ntford](https://github.com/ntford)
