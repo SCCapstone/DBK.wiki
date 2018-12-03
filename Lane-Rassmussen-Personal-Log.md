@@ -1,3 +1,5 @@
+# Dec 2 2018
+Have completed the calculations screen along with being nearly done with the navigation drawer. 
 # Nov 26 2018
 Continued to work on the demo app. 
 # Nov 19 2018
