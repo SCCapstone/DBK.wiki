@@ -1,3 +1,5 @@
+## Dec 6 2018: Back form thanksgiving brewak and the group has made a final stagb at what our presenting model, and proof of concept will be. I worked on the navigation drawer with lane, but had trouble pulling from the master, and he finished the navigation activity. ill now finish up my presentation for tomorrows demo time. 
+
 ## Nov 18 2018: 
 heading into the thanksgiving break, I have begun to look at one of the issues Vidal has pojnted out, the readme, and how it needs step by step instruction to install and run our app. the Bluetooth component of this will very important to the use of the app, so I need to check with my group and see the progress on our Bluetooth connectivity. 
 ## Nov 11 2018:
