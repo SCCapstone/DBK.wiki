@@ -32,3 +32,9 @@ Contacted the client to ask specific questions that have popped up recently on f
 
 # November 18, 2018
 Worked on functionality of the app.
+
+# November 25, 2018
+Worked on the functionality of the app and merge conflicts.
+
+# December 2, 2018
+Worked on the functionality of app and preparation for release and the demo.
