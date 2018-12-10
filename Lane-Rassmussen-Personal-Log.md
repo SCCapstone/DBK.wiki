@@ -1,3 +1,5 @@
+# Dec 10 2018
+Completed the proof of concept along with doing a demo presentation.
 # Dec 2 2018
 Have completed the calculations screen along with being nearly done with the navigation drawer. 
 # Nov 26 2018
