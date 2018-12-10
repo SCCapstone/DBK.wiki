@@ -18,5 +18,8 @@
 # November 19, 2018
      Met with team in Capstone Lab to discuss progress on project and appoint certain problems 
      to certain people. 
-# November 30
+# November 30, 2018
      Went over issues and starting to fix any that were applied to me.
+# December 10, 2019
+     Presentation went well, looking over small issues in code for next semester and beggining to move forward with 
+     bluetooth and save  history implementation
