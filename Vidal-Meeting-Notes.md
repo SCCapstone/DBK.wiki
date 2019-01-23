@@ -1,3 +1,12 @@
+### Jan 23, 2019
+
+Already have Android tests up, somewhat.
+
+For next meeting:
+- Add beta Issues
+- demo
+
+
 ### Dec 3, 2018
 
 Demo:
