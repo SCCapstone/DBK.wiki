@@ -1,3 +1,6 @@
+# Jan 27 2019
+had first meeting of semester with team. Discussed unit testing to be done via TravisCL.
+
 # Dec 10 2018
 Completed the proof of concept along with doing a demo presentation.
 # Dec 2 2018
