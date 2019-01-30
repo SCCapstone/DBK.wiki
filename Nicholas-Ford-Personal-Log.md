@@ -1,3 +1,15 @@
+# January 27, 2019
+Met with Vidal and decided on the "todo list" for the priority issues with the app. Emailed the client to check in and let him know what our goals are.
+
+# January 20, 2019
+Decided a time to meet each week and decided the time bi-weekly meeting with Vidal.
+
+# January 13, 2019
+End of the Winter break did very little with the app.
+
+# December 9, 2018
+Presented demo and listed out what we wanted to do when we get back from the break. Couple of bugs we need to address before continuing on to the next big feature of the app. 
+
 # December 2, 2018
 Worked on the functionality of app and preparation for release and the demo.
 
