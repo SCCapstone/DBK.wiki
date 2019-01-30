@@ -1,40 +1,40 @@
-# [Milestone 3 Repo](https://github.com/SCCapstone/m3-ntford)
-
-# September 10, 2018
-Met with the team. We made contact with our client through email.Talked about some basic ideas about the project. I will be taking the role of Client Representative.
-
-# September 15, 2018
-Coordinated with the team through GroupMe during the storm to get milestone #4 done. Also since our meeting was canceled we talked about specific details about designing the app.
-
-# September 23, 2018
-Met with the team and contacted the client and decided on a meeting time where we will receive the equipment that we will be working with. Made rough designs on how the app will look like on an android device.
-
-# September 30, 2018
-Met out client in person to discuss details on the app. Gave us our own machine for our testing purposes. Also met with the team again to work on the detailed design of the app.
-
-# October 7, 2018
-Worked on completing milestones. Did research Android studio.
-
-# October 14, 2018
-Worked on a demo for milestone 3 using Android Studio. Did basic testing for ideas to implement on project.
-
-# October 21, 2018
-Met with the team to work on Architecture and Design.
-
-# October 28, 2018
-Finished Architecture with team.
-
-# November 4, 2018
-Met with the team to plan how to go about working on the app to demo in December.
-
-# November 11, 2018
-Contacted the client to ask specific questions that have popped up recently on functionality. Asked for documentation about Bluetooth and the specific data it gives.
-
-# November 18, 2018
-Worked on functionality of the app.
+# December 2, 2018
+Worked on the functionality of app and preparation for release and the demo.
 
 # November 25, 2018
 Worked on the functionality of the app and merge conflicts.
 
-# December 2, 2018
-Worked on the functionality of app and preparation for release and the demo.
+# November 18, 2018
+Worked on functionality of the app.
+
+# November 11, 2018
+Contacted the client to ask specific questions that have popped up recently on functionality. Asked for documentation about Bluetooth and the specific data it gives.
+
+# November 4, 2018
+Met with the team to plan how to go about working on the app to demo in December.
+
+# October 28, 2018
+Finished Architecture with team.
+
+# October 21, 2018
+Met with the team to work on Architecture and Design.
+
+# October 14, 2018
+Worked on a demo for milestone 3 using Android Studio. Did basic testing for ideas to implement on project.
+
+# October 7, 2018
+Worked on completing milestones. Did research Android studio.
+
+# September 30, 2018
+Met out client in person to discuss details on the app. Gave us our own machine for our testing purposes. Also met with the team again to work on the detailed design of the app.
+
+# September 23, 2018
+Met with the team and contacted the client and decided on a meeting time where we will receive the equipment that we will be working with. Made rough designs on how the app will look like on an android device.
+
+# September 15, 2018
+Coordinated with the team through GroupMe during the storm to get milestone #4 done. Also since our meeting was canceled we talked about specific details about designing the app.
+
+# September 10, 2018
+Met with the team. We made contact with our client through email.Talked about some basic ideas about the project. I will be taking the role of Client Representative.
+
+# [Milestone 3 Repo](https://github.com/SCCapstone/m3-ntford)
