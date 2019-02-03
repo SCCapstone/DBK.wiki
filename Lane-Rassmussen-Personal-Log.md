@@ -1,6 +1,7 @@
+# Feb 3 2019
+Unit and behavioral testing set up. Updated readme for instructions on testing.
 # Jan 27 2019
-had first meeting of semester with team. Discussed unit testing to be done via TravisCL.
-
+had first meeting of semester with team. Discussed unit testing to be done.
 # Dec 10 2018
 Completed the proof of concept along with doing a demo presentation.
 # Dec 2 2018
