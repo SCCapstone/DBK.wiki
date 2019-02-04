@@ -1,3 +1,6 @@
+# Febuary 3, 2019
+Planned a meeting with the client to show our progress with the app.
+
 # January 27, 2019
 Met with Vidal and decided on the "todo list" for the priority issues with the app. Emailed the client to check in and let him know what our goals are.
 
