@@ -1,3 +1,6 @@
+## Feb 5 2019: 
+The first group milestone of unit testing was completed, not at my hand though. LAne and Peter were the main contributors, as peter had already implemented some sort of unit testing last semester, and Lane fine tuned it for the turn in time. our contact at DBK is recovering from a surgery, so he is TBD on our next meeting time. 
+
 ## Jan 31 2019:
 THE DBK group has had our first Meeting with Dr. VIdal, and we have started mapping out what we will use as our unit testing. the group usually meets wednesday's, but given outside circumstances, we did not meet yesterday, and i will attempt to convene with my partners this evening and work to finish unit testing tomorrow, worst case saturday for the milestone. 
 
