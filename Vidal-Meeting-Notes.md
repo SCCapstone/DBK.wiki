@@ -1,3 +1,19 @@
+### Feb 6, 2019
+- Andrew Lokantsov [@Lokantsov](https://github.com/Lokantsov)
+
+No demo.
+
+For beta: 
+- will have multiple jobs. 
+- add some mocking for bluetooth
+- looks good
+- export data, csv
+
+Create github Issues for the features above. Add to Beta milestone. Start coding.
+
+Next meeting:
+- demo
+
 ### Jan 23, 2019
 
 Already have Android tests up, somewhat.
