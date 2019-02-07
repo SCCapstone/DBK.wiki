@@ -1,3 +1,9 @@
+# 2019-02-07
+
+Set up TravisCI to automatically run continuous integration testing, ensure that there are no breaking changes between builds.
+
+# Undated previous logs
+
 The client has stated they want both android and iOS applications.
 
 There are two ways to develop an application for both platforms. ReactNative allows you to write a single code base that can be compiled to both systems, or one can simply use the standard toolkits for both systems. Most of our group does not have JavaScript/ReactJS/JSX programming experience, so in either case we would have to learn a new language.
