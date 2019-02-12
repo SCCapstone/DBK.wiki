@@ -1,3 +1,6 @@
+# Febuary 10, 2019
+Began work on making the app ready to leave beta stages
+
 # Febuary 3, 2019
 Planned a meeting with the client to show our progress with the app.
 
