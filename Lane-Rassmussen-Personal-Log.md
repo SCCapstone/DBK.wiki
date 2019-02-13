@@ -1,3 +1,5 @@
+# Feb 10 2019
+Continued to work on unit testing. meeting with client next week.
 # Feb 3 2019
 Unit and behavioral testing set up. Updated readme for instructions on testing.
 # Jan 27 2019
