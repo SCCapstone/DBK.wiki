@@ -1,3 +1,25 @@
+# 2019-02-14
+
+Detected and fixed bug where the calculated features of `SiteInfo` were incorrect after it had been stored and retrieved from the database. A unit test was written and this was fixed.
+
+Using `Robolectric`, I was able to avoid making every test involving the database an instrumented test. It is now possible to run all tests on the host machine directly without needing an android device or an emulator. However, I would like to complain about the Android application architecture that creating a database instance requires an instance of the whole operating system (or a simulation thereof) as a dependency rather than directly asking for an SQLite implementation; this is a Law of Demeter violation and makes testing unnecessarily difficult. Further, the `Context` variable is an example of global mutable state (i.e., global variables with extra steps) which is widely agreed to be a bad design pattern.
+
+I have come to accept that Android relies heavily on global variables for the application and interface logic, so I will be trying my best to isolate this from the business logic.
+
+For the time being, the bluetooth code has been commented out. Hopefully working with the asynchronous tasks for the database will provide some enlightenment on how best to handle that.
+
+All issues blocking the UI redesign have been resolved; tomorrow I plan on doing that.
+
+# 2019-02-13
+
+Met with client today. He approves of all of the changes proposed by Dr. Vidal (namely managing several jobs and organizing them, beyond the scope of his original request).
+
+# 2019-02-12
+
+Added several issues to the GitHub regarding the path to our Beta release. Namely, we need to clean up the codebase by feeding everything through the Database to make things better fit the established "best practices".
+
+Among those issues, most of the objects were added to the database, but the view fragments have not yet been changed to reflect this as they need to be redesigned. A redesign has been started, but was abandoned unnecessary work would have been done if the database-related issues were not completed first.
+
 # 2019-02-07
 
 Set up TravisCI to automatically run continuous integration testing, ensure that there are no breaking changes between builds.
