@@ -4,6 +4,8 @@ Today and yesterday were both spent working on the Beta UI redesign. Today that 
 
 While I waited for that, I did some general housekeeping throughout the repository, including deleting old branches whose changes are either irrelevant or merged with master as well as creating several new issues, categorizing those issues, and adding them to milestones.
 
+My goal for tomorrow is to create unit test sub-issues for all of the testable bugs we are currently encountering, and then begin working on the Bluetooth `ViewModel` (Issue #50).
+
 # 2019-02-14
 
 Detected and fixed bug where the calculated features of `SiteInfo` were incorrect after it had been stored and retrieved from the database. A unit test was written and this was fixed.
