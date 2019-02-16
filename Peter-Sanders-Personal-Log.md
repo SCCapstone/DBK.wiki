@@ -1,3 +1,9 @@
+# 2019-02-16
+
+Today and yesterday were both spent working on the Beta UI redesign. Today that has finally been "completed", although it is not totally free of even very obvious bugs. Nevertheless, all tests pass so it was merged. Several issues were added for the new bugs it created, which do not yet have tests, and a pull request has been created to merge these changes. It is pending approval from a reviewer within the group before it can be merged to master.
+
+While I waited for that, I did some general housekeeping throughout the repository, including deleting old branches whose changes are either irrelevant or merged with master as well as creating several new issues, categorizing those issues, and adding them to milestones.
+
 # 2019-02-14
 
 Detected and fixed bug where the calculated features of `SiteInfo` were incorrect after it had been stored and retrieved from the database. A unit test was written and this was fixed.
