@@ -2,7 +2,7 @@
 
 Today and yesterday were both spent working on the Beta UI redesign. Today that has finally been "completed", although it is not totally free of even very obvious bugs. Nevertheless, all tests pass so it was merged. Several issues were added for the new bugs it created, which do not yet have tests, and a pull request has been created to merge these changes. It is pending approval from a reviewer within the group before it can be merged to master.
 
-While I waited for that, I did some general housekeeping throughout the repository, including deleting old branches whose changes are either irrelevant or merged with master as well as creating several new issues, categorizing those issues, and adding them to milestones.
+While I waited for that, I did some general housekeeping throughout the repository, including deleting old branches whose changes are either irrelevant or merged with master as well as creating several new issues, categorizing those issues, and adding them to milestones. I also turned off the requirement that unit tests pass in order to merge to master, so that new unit tests can be added without necessarily adding a fix in the same commit. This is to encourage more frequent commits and stronger testing of bugs.
 
 My goal for tomorrow is to create unit test sub-issues for all of the testable bugs we are currently encountering, and then begin working on the Bluetooth `ViewModel` (Issue #50).
 
