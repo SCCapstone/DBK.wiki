@@ -1,3 +1,9 @@
+# 2019-02-17
+
+There are at this point enough unit tests in place that I can turn off the required merge approval in favor of build badges and frequent commits to master, respecting the principles of Continuous Integration. Most of today has been spent writing unit tests and solving bugs.
+
+As another complaint about the standard library for Android, the documentation on how to test `LiveData` is very poor, but today I found [some unit test's in Google's own source code](https://android.googlesource.com/platform/frameworks/support/+/androidx-master-dev/room/integration-tests/testapp/src/androidTest/java/androidx/room/integration/testapp/test) that test `LiveData` and learned how to better test it in our application.
+
 # 2019-02-16
 
 Today and yesterday were both spent working on the Beta UI redesign. Today that has finally been "completed", although it is not totally free of even very obvious bugs. Nevertheless, all tests pass so it was merged. Several issues were added for the new bugs it created, which do not yet have tests, and a pull request has been created to merge these changes. It is pending approval from a reviewer within the group before it can be merged to master.
