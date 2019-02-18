@@ -1,3 +1,6 @@
+# Febuary 17, 2019
+Met with the client, and Demoed the app for feedback that we will be implementing before the beta deadline. Also worked on functionality of the app,
+
 # Febuary 10, 2019
 Began work on making the app ready to leave beta stages
 
