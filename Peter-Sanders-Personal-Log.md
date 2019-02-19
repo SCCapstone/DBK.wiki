@@ -1,8 +1,6 @@
 # 2019-02-19
 
-## 11:00
-
-Planning on doing nothing today as I have worked roughly 36 hours on this project since this time one week ago and have work to do for other classes. May update later if I develop some free time.
+Doing nothing today as I have worked roughly 36 hours on this project since this time one week ago and have work to do for other classes. May update later if I develop some free time.
 
 # 2019-02-18
 
