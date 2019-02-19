@@ -1,3 +1,13 @@
+# 2019-02-19
+
+## 11:00
+
+Planning on doing nothing today as I have worked roughly 36 hours on this project since this time one week ago and have work to do for other classes. May update later if I develop some free time.
+
+# 2019-02-18
+
+Wrote [Wiki page](https://github.com/SCCapstone/DBK/wiki/Background-and-Async) on my findings on background tasks and how to unit test them.
+
 # 2019-02-17
 
 There are at this point enough unit tests in place that I can turn off the required merge approval in favor of build badges and frequent commits to master, respecting the principles of Continuous Integration. Most of today has been spent writing unit tests and solving bugs.
