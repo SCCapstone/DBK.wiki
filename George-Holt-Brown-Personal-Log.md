@@ -1,3 +1,5 @@
+## Feb 18 2019:
+Met with client last week, said that app was good but we need to adjust so that the number of needed boost boxes is not shown, as it was giving a decimal. working for milestone. 
 ## Feb 5 2019: 
 The first group milestone of unit testing was completed, not at my hand though. LAne and Peter were the main contributors, as peter had already implemented some sort of unit testing last semester, and Lane fine tuned it for the turn in time. our contact at DBK is recovering from a surgery, so he is TBD on our next meeting time. 
 
