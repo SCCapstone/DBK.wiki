@@ -1,3 +1,24 @@
+### Feb 20, 2019
+
+Demo
+- Can add house
+- 
+
+Will need button that fakes a boost boxes.
+
+Beta Issues approved:
+
+[#49 Calculator View does not populate from selected job](../issues/49)  
+[#47 Data export as CSV file.](../issues/47)  
+[#31 Switch between Calculator & Bluetooth using tab view](../issues/31)  
+[#30 Replace Bluetooth Activity with Bluetooth Card](../issues/30)  
+[#56 Selecting a Job crashes program with NullPointerException](../issues/56)  
+[#45 Imperial/Metric switch](../issues/45)  
+[#43 Persistent storage of `Settings`](../issues/43)  
+[#42 "About  Us" view](../issues/42)  
+[#32 Put list of jobs in Navigation Drawer contents](../issues/32)  
+
+
 ### Feb 6, 2019
 - Andrew Lokantsov [@Lokantsov](https://github.com/Lokantsov)
 
