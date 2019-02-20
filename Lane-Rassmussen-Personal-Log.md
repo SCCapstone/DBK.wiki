@@ -1,3 +1,5 @@
+# Feb 17 2019
+Met with client to discuss progress of app. Client is happy with it so far. To continue working on it for beta release.
 # Feb 10 2019
 Continued to work on unit testing. meeting with client next week.
 # Feb 3 2019
