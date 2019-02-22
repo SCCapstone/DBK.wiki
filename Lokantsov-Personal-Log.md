@@ -20,6 +20,12 @@
      to certain people. 
 # November 30, 2018
      Went over issues and starting to fix any that were applied to me.
-# December 10, 2019
+# December 10, 2018
      Presentation went well, looking over small issues in code for next semester and beggining to move forward with 
      bluetooth and save  history implementation
+# January 23, 2019
+     Met with group after winter break and went over what's left to do on the assignment
+# February 13, 2019
+     Met with client to iron out some minor details about the product and see what their first impressions are on it.
+# February 20, 2019
+     Working on the project
