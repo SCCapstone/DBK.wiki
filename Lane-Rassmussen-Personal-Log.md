@@ -1,3 +1,5 @@
+# Feb 24 2019
+Worked on program to prepare for the Beta release. Worked on the Home screen along with fixing minor issues. still trying to figure out the tab issue.
 # Feb 17 2019
 Met with client to discuss progress of app. Client is happy with it so far. To continue working on it for beta release.
 # Feb 10 2019
