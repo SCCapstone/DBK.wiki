@@ -1,3 +1,7 @@
+# 2019-02-28
+
+Migrated to `androidx` to make use of the unit testing libraries it provides.
+
 # 2019-02-19
 
 Doing nothing today as I have worked roughly 36 hours on this project since this time one week ago and have work to do for other classes. May update later if I develop some free time.
