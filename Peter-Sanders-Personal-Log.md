@@ -1,6 +1,6 @@
 # 2019-03-03
 
-Closed issues 49, 60, and 66. Working on more.
+Closed issues 49, 60, 66, and 30.
 
 # 2019-02-28
 
