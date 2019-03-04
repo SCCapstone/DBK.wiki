@@ -2,6 +2,10 @@
 
 Closed issues 49, 60, 66, and 30.
 
+Complaint: Still have not found an effective way to run UI testing on an automated basis. That is the main contribution 
+
+Commendation: Lane is doing well with the CI pipeline. TravisCI records show that on at least one occasion he reverted changes after CI indicated the changes broke the build, and he appears to be committing code more frequently and in smaller chunks. He is also the second greatest contributor in terms of changes made.
+
 # 2019-02-28
 
 Migrated to `androidx` to make use of the unit testing libraries it provides.
