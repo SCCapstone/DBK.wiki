@@ -1,3 +1,7 @@
+# 2019-03-03
+
+Closed issues 49, 60, and 66. Working on more.
+
 # 2019-02-28
 
 Migrated to `androidx` to make use of the unit testing libraries it provides.
