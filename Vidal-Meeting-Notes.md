@@ -1,7 +1,7 @@
 ### Mar 6, 2019
 - George Brown [@Holtb4000](https://github.com/Holtb4000)
 
-For RC1 A project you will need to add a couple more small features.
+For an A-project you will need to add a couple more small features for RC1.
 
 First, implement all current open issues for RC1.
 
