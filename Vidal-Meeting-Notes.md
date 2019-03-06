@@ -1,3 +1,13 @@
+### Mar 6, 2019
+- George Brown [@Holtb4000](https://github.com/Holtb4000)
+
+For RC1 A project you will need to add a couple more small features.
+
+First, implement all current open issues for RC1.
+
+For next meeting:
+- demo
+
 ### Feb 20, 2019
 
 Demo
