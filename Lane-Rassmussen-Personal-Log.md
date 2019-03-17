@@ -1,3 +1,5 @@
+# Mar 17 2019
+Worked on completing issues with the beta including the hamburger menu, icon, and add profile button.
 # Mar 3 2019
 Finished as many of the issues as we could before Beta release. Main issues fixed were the tab views, about us page, and splash screen. This also included making format changes in the app to account for the toolbar.
 # Feb 24 2019
