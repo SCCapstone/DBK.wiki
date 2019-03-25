@@ -1,3 +1,5 @@
+# Mar 24 2019
+Issues 72, 73, and 75 were finished and closed. Still looking to correct other issues before rc1 release.
 # Mar 17 2019
 Worked on completing issues with the beta including the hamburger menu, icon, and add profile button.
 # Mar 3 2019
