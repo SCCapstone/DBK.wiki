@@ -1,10 +1,25 @@
-# Febuary 17, 2019
+# March 24, 2019
+Worked on calculator issues and other issues relating to the about us page.
+
+# March 17, 2019
+Worked on clearing issues mainly dealing with the issues related to the calculator screen.
+
+# March 10, 2019
+Worked on clearing issues for the beta release. Worked on more bugs.
+
+# March 3, 2019
+Implemented splash page and fixed the blank screen boot up bug in the app to prepare for the beta release.
+
+# February 24, 2019
+Worked on bugs in the layout of the app making sure that everything is aligned for use in the app. Decided how to implement more features in accordance to feedback given by the client.
+
+# February 17, 2019
 Met with the client, and Demoed the app for feedback that we will be implementing before the beta deadline. Also worked on functionality of the app,
 
-# Febuary 10, 2019
+# February 10, 2019
 Began work on making the app ready to leave beta stages
 
-# Febuary 3, 2019
+# February 3, 2019
 Planned a meeting with the client to show our progress with the app.
 
 # January 27, 2019
