@@ -1,3 +1,12 @@
+### Mar 27, 2019
+
+TODO:
+- Move all open Issues to RC1
+- When you are done adding RC1 issues then @-mention me so I can approve
+
+For next meeting:
+- demo
+
 ### Mar 6, 2019
 - George Brown [@Holtb4000](https://github.com/Holtb4000)
 
