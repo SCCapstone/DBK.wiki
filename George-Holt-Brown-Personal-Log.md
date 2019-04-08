@@ -1,3 +1,5 @@
+##April 08 2019:
+In the past wekeend before our release the mbiggest problem is trying to debug the change between calculator screens. i just got a new computer =, so adding ahs been a bit aof a struggle, as Android studio uses almost all my CPU usage and it is difficult to test anything before committing. peter has indicated that the problem may lie within not developing testing with the code. 
 ## Feb 18 2019:
 Met with client last week, said that app was good but we need to adjust so that the number of needed boost boxes is not shown, as it was giving a decimal. working for milestone. 
 ## Feb 5 2019: 
