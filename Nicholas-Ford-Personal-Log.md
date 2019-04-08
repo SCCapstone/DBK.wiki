@@ -1,7 +1,7 @@
-#April 7, 2019
+# April 7, 2019
 Cleared Issues in preparation for RC1  
 
-#March 31, 2019
+# March 31, 2019
 Finished New calculator fixing bugs
 
 # March 24, 2019
