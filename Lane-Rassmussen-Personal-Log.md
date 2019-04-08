@@ -1,3 +1,5 @@
+# Apr 7 2019
+Completed most of the bugs for the RC1 release. These fixed bugs included the incorrect calculator, blank screens, and a mock boost box simulation.
 # Mar 31 2019
 Worked on the toolbar for rc1. Main issues that were fixed were duplicates/ redundancies of code.
 # Mar 24 2019
