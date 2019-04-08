@@ -1,3 +1,9 @@
+#April 7, 2019
+Cleared Issues in preparation for RC1  
+
+#March 31, 2019
+Finished New calculator fixing bugs
+
 # March 24, 2019
 Worked on calculator issues and other issues relating to the about us page.
 
