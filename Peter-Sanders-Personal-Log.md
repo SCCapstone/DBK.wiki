@@ -1,3 +1,9 @@
+# 2019-04-05 - 2019-04-07
+
+Attempted unsuccessfully to debug issue #74. Lane would eventually find a solution by replacing the `FragmentPagerAdapter` with a `FragmentStatePagerAdapter`. I am not convinced this should be necessary and it may indicate either a bug elsewhere in our code or a bug in the `FragmentPagerAdapter` itself.
+
+Resolved build/git/CI related issues with merging Ford's calculator branch.
+
 # 2019-03-03
 
 Closed issues 49, 60, 66, and 30.
