@@ -29,3 +29,11 @@
      Met with client to iron out some minor details about the product and see what their first impressions are on it.
 # February 20, 2019
      Working on the project
+# March 6, 2019
+     Looking at issues that are pinged on the repository and trying to fix those
+# March 23, 2019
+     Cleared up some issues with Lane, still some to fix, namely the calculator
+# April 9, 2019
+     
+
+#
