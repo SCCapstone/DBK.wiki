@@ -1,3 +1,11 @@
+### Apr 10, 2019
+
+Display name of current job on title bar.
+
+Next meeting:
+- demo
+
+
 ### Mar 27, 2019
 
 TODO:
