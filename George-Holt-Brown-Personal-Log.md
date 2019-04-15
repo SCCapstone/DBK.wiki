@@ -1,3 +1,4 @@
+## April 14 2019: Lane has begun to find bugs in our test gorups app, and i will add ot the list as soon as possible. minor kink with the csv export that lane has also started. will keep plugging to ad to demo for vidal next meeting.
 ## April 08 2019:
 In the past wekeend before our release the mbiggest problem is trying to debug the change between calculator screens. i just got a new computer =, so adding ahs been a bit aof a struggle, as Android studio uses almost all my CPU usage and it is difficult to test anything before committing. peter has indicated that the problem may lie within not developing testing with the code. 
 ## Feb 18 2019:
