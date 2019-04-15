@@ -1,3 +1,5 @@
+# Apr 15 2019
+Tested healthyspirits app and found multiple bugs for it. Will continue to test before end of week.
 # Apr 7 2019
 Completed most of the bugs for the RC1 release. These fixed bugs included the incorrect calculator, blank screens, and a mock boost box simulation.
 # Mar 31 2019
