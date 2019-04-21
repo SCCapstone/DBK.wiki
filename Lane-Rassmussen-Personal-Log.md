@@ -1,3 +1,5 @@
+# Apr 21 2019
+Finished testing other team's app. Also worked on fixing QA issues listed by the other team for us.
 # Apr 15 2019
 Tested healthyspirits app and found multiple bugs for it. Will continue to test before end of week.
 # Apr 7 2019
