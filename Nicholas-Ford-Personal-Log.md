@@ -1,3 +1,9 @@
+# April 21, 2019
+Continued to work on QA bugs and finish QA testing Healthy Spirits.
+
+# April 14, 2019
+Looked at Healthy Spirits app to do QA and find bugs. Addressed some of the easier bugs through our QA.
+
 # April 7, 2019
 Cleared Issues in preparation for RC1  
 
