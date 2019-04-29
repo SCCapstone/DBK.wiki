@@ -1,3 +1,5 @@
+# Apr 29 2019
+Worked on making boost box card reader look good, working on demo presentation for final milestone.
 # Apr 21 2019
 Finished testing other team's app. Also worked on fixing QA issues listed by the other team for us.
 # Apr 15 2019
