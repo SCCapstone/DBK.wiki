@@ -1,3 +1,4 @@
+## April 28 2019: last entry, trying to finish up the csv, and maybe help on last touches to app. will be working steadily all day tomorrow. hope to have the output functional by mid day tomorrow. 
 ## April 21 2019:
  Shifting to the final push, i must finish up the CSV output file. also ive taken the task of creating the team website, and the video, which i have a good idea for what i want to do, but again muat finish the CSV file option for that to happen. all is comming together, very exciting. 
 ## April 14 2019:
