@@ -1,3 +1,6 @@
+#April 28, 2019
+Finalized presentation, fixed the last of the QA bugs and worked on putting together a demo for our presentation date.
+
 # April 21, 2019
 Continued to work on QA bugs and finish QA testing Healthy Spirits.
 
