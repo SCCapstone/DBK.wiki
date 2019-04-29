@@ -36,3 +36,10 @@
      Grouped up to work on the project and make decisions about how to proceed with leftover issues
 # April 20-24 2019
      Met almost every day in the capstone lab to work 
+# April 28, 2019
+     Entered crunch period where the team is trying to finish all immediately important bugs/features.
+     Working on implementing the "delete job" and "edit job name" buttons to jobs, and their functionalities.
+     Progress made, but work still needs to be finished
+# April 29, 2019
+     Met up to discuss the presentation and make sure the app is fully functional. 
+     
