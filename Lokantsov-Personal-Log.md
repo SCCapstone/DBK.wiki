@@ -41,5 +41,6 @@
      Working on implementing the "delete job" and "edit job name" buttons to jobs, and their functionalities.
      Progress made, but work still needs to be finished
 # April 29, 2019
-     Met up to discuss the presentation and make sure the app is fully functional. 
-     
+     Met up to discuss the presentation and make sure the app is fully 
+# April 30, 2019
+      Presentation was a smooth success, and the final release is out for the client to receive. Job well done.
